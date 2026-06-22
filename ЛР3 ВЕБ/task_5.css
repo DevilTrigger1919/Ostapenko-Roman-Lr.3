@@ -1,0 +1,174 @@
+/* Світла тема (за замовчуванням) */
+ /* #f8f9fa
+ #212529
+ #0d6efd
+ #dee2e6
+ rgba(0, 0, 0, 0.075) */
+
+
+/* Темна тема */
+ /* #212529
+ #f8f9fa
+ #85d3ff
+ #495057
+ rgba(255, 255, 255, 0.075) */
+
+:root {
+    --bg-color: #f8f9fa;
+    --text-color: #212529;
+    --primary-color: #0d6efd;
+    --border-color: #dee2e6;
+    --table-stripe-color: #f1f3f5;
+    --header-text-color: #ffffff;
+    --code-bg-color: rgba(0, 0, 0, 0.05);
+}
+
+.dark-theme {
+    /* Темна тема */
+    --bg-color: #212529;
+    --text-color: #f8f9fa;
+    --primary-color: #85d3ff;
+    --border-color: #495057;
+    --table-stripe-color: #343a40;
+    --header-text-color: #212529;
+    --code-bg-color: rgba(255, 255, 255, 0.075);
+}
+
+
+
+body {
+    padding: 0;
+    margin: 0;
+    background-color: var(--bg-color); 
+    color: var(--text-color); 
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.page-wrapper {
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+
+h1 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+}
+
+p,
+ul {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 1rem;
+}
+
+th,
+td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+thead th {
+    background-color: var(--primary-color);
+    color: var(--header-text-color);
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--table-stripe-color);
+}
+
+td:last-child {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: var(--code-bg-color);
+}
+
+
+.advantages-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.advantages-list li {
+    padding-left: 30px;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.advantages-list li::before {
+    content: '✓';
+    color: #28a745;
+    position: absolute;
+    left: 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+
+.theme-label {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+#theme-toggle {
+    display: none;
+}
+ 
+
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.page-wrapper {
+    font-family: Arial, sans-serif;
+    transition: 0.3s; 
+    height: 100vh;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.theme-label {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    font-size: 24px;
+}
